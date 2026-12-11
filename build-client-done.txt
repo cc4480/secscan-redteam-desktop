@@ -1,1 +1,0 @@
-﻿ROOT=1 DESKTOP=-1
